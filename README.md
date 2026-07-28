@@ -21,6 +21,8 @@ This project develops a fraud detection system capable of identifying fraudulent
 
 > **Note:** The dataset is proprietary and is not included in this repository.
 
+- <img src="images/fraud_count_plot.png" alt="App Screenshot" width="400">
+
 ---
 
 ## 🛠 Tech Stack
@@ -72,6 +74,9 @@ This project develops a fraud detection system capable of identifying fraudulent
 - IP Risk Score
 - Internal Risk Score
 - Location Mismatch
+
+- <img src="images/feature.png" alt="App Screenshot" width="800">
+
 
 ---
 
